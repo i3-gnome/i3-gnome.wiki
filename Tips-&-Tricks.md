@@ -29,3 +29,7 @@ GNOME Flashback integrates more features from GNOME such as full functionality f
 Also it helps with function keys including bright screen management, sound and so on **out-of-the-box**.
 
 Note: this approach (finally) fixes [#11](https://github.com/jcstr/i3-gnome/issues/11) in a simple way.
+
+### GNOME lock screen
+Add gnome-screensaver to the i3 config file with `exec --no-startup-id /usr/bin/gnome-screensaver` and then send an appropriate dbus command to lock the session:
+`dbus-send --type=method_call --dest=org.gnome.ScreenSaver /org/gnome/ScreenSaver org.gnome.ScreenSaver.Lock`
