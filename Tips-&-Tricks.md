@@ -3,7 +3,7 @@
 
 ### GNOME Settings Daemon
 ```
-exec --no-startup-id /usr/lib/gnome-settings-daemon/gsd-xsettings
+exec --no-startup-id /usr/lib/gsd-xsettings
 ```
 [gsd-xsettings](https://bugs.archlinux.org/task/53800).
 
