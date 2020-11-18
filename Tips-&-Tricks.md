@@ -30,6 +30,11 @@ Also it helps with function keys including bright screen management, sound and s
 
 Note: this approach (finally) fixes [#11](https://github.com/jcstr/i3-gnome/issues/11) in a simple way.
 
+### 1st workspace showing Gnome desktop as window
+Try to disable desktop - `gsettings set org.gnome.gnome-flashback desktop false`.
+
+As [@muktupavels](https://github.com/muktupavels) commented on [#76](https://github.com/i3-gnome/i3-gnome/issues/76).
+
 ### GNOME lock screen
 Add gnome-screensaver to the i3 config file with `exec --no-startup-id /usr/bin/gnome-screensaver` and then send an appropriate dbus command to lock the session:
 `dbus-send --type=method_call --dest=org.gnome.ScreenSaver /org/gnome/ScreenSaver org.gnome.ScreenSaver.Lock`
